@@ -1,0 +1,4 @@
+,Accuracy,Log_Loss,Brier_Score
+Original Model - Backtest (46 matches),0.5869565217391305,0.9155478644950455,0.5355478760175805
+Final Model - Holdout (10 matches),0.3,1.3822859794839646,0.8162056688535234
+Historical Baseline - Holdout (10 matches),0.0,1.229661575164659,0.766035694970254
